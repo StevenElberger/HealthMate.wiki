@@ -6,3 +6,4 @@ Some possibilities for updating the Android application are:
 * Standardize strings.xml
 * Implement Android-specific naming conventions (using m for field names, etc.)
 * Implement getters and setters (make field variables private)
+* Test the application as a whole
